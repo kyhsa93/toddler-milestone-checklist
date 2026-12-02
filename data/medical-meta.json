@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T09:23:55.088Z",
+  "updatedAt": "2026-12-02T16:05:49.950Z",
   "staleRegions": [],
   "emergencyStale": false,
   "regions": [
@@ -54,8 +54,8 @@
     {
       "code": "gyeonggi",
       "name": "경기도",
-      "pharmacy": 2701,
-      "emergency": 97
+      "pharmacy": 2702,
+      "emergency": 96
     },
     {
       "code": "gangwon",
@@ -72,7 +72,7 @@
     {
       "code": "chungnam",
       "name": "충청남도",
-      "pharmacy": 437,
+      "pharmacy": 436,
       "emergency": 20
     },
     {

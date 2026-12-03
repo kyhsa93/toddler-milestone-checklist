@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T16:05:49.950Z",
+  "updatedAt": "2026-12-03T20:33:27.793Z",
   "staleRegions": [],
   "emergencyStale": false,
   "regions": [
@@ -18,7 +18,7 @@
     {
       "code": "daegu",
       "name": "대구광역시",
-      "pharmacy": 432,
+      "pharmacy": 435,
       "emergency": 25
     },
     {
@@ -54,13 +54,13 @@
     {
       "code": "gyeonggi",
       "name": "경기도",
-      "pharmacy": 2702,
+      "pharmacy": 2700,
       "emergency": 96
     },
     {
       "code": "gangwon",
       "name": "강원특별자치도",
-      "pharmacy": 304,
+      "pharmacy": 305,
       "emergency": 23
     },
     {
@@ -72,25 +72,25 @@
     {
       "code": "chungnam",
       "name": "충청남도",
-      "pharmacy": 436,
+      "pharmacy": 435,
       "emergency": 20
     },
     {
       "code": "jeonbuk",
       "name": "전북특별자치도",
-      "pharmacy": 281,
+      "pharmacy": 280,
       "emergency": 21
     },
     {
       "code": "jeonnam",
       "name": "전라남도",
-      "pharmacy": 214,
+      "pharmacy": 213,
       "emergency": 46
     },
     {
       "code": "gyeongbuk",
       "name": "경상북도",
-      "pharmacy": 457,
+      "pharmacy": 459,
       "emergency": 35
     },
     {

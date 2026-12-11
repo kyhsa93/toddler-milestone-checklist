@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T08:50:55.717Z",
+  "updatedAt": "2026-12-11T10:13:46.566Z",
   "staleRegions": [],
   "emergencyStale": false,
   "regions": [
@@ -18,7 +18,7 @@
     {
       "code": "daegu",
       "name": "대구광역시",
-      "pharmacy": 437,
+      "pharmacy": 438,
       "emergency": 25
     },
     {

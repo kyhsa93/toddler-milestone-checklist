@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T10:13:46.566Z",
+  "updatedAt": "2026-12-12T10:31:52.609Z",
   "staleRegions": [],
   "emergencyStale": false,
   "regions": [
@@ -54,7 +54,7 @@
     {
       "code": "gyeonggi",
       "name": "경기도",
-      "pharmacy": 2702,
+      "pharmacy": 2705,
       "emergency": 97
     },
     {

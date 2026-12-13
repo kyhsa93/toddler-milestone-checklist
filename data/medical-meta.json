@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T10:31:52.609Z",
+  "updatedAt": "2026-12-13T08:34:37.354Z",
   "staleRegions": [],
   "emergencyStale": false,
   "regions": [
@@ -90,7 +90,7 @@
     {
       "code": "gyeongbuk",
       "name": "경상북도",
-      "pharmacy": 459,
+      "pharmacy": 460,
       "emergency": 35
     },
     {

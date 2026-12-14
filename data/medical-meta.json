@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-13T08:34:37.354Z",
+  "updatedAt": "2026-12-14T08:59:23.542Z",
   "staleRegions": [],
   "emergencyStale": false,
   "regions": [
     {
       "code": "seoul",
       "name": "서울특별시",
-      "pharmacy": 2442,
+      "pharmacy": 2441,
       "emergency": 75
     },
     {
@@ -54,7 +54,7 @@
     {
       "code": "gyeonggi",
       "name": "경기도",
-      "pharmacy": 2705,
+      "pharmacy": 2706,
       "emergency": 97
     },
     {
@@ -96,7 +96,7 @@
     {
       "code": "gyeongnam",
       "name": "경상남도",
-      "pharmacy": 541,
+      "pharmacy": 543,
       "emergency": 48
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T08:59:23.542Z",
+  "updatedAt": "2026-12-15T14:58:48.820Z",
   "staleRegions": [],
   "emergencyStale": false,
   "regions": [
@@ -72,7 +72,7 @@
     {
       "code": "chungnam",
       "name": "충청남도",
-      "pharmacy": 434,
+      "pharmacy": 435,
       "emergency": 20
     },
     {
@@ -96,7 +96,7 @@
     {
       "code": "gyeongnam",
       "name": "경상남도",
-      "pharmacy": 543,
+      "pharmacy": 544,
       "emergency": 48
     },
     {
